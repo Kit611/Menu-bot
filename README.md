@@ -20,6 +20,9 @@
 - часовой пояс
 - заново
 
+## Сервер
+См. deploy/SERVER.md
+
 ## Тесты
     python -m pytest
 
